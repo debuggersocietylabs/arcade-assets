@@ -1,0 +1,21 @@
+{
+  "name": "arcade-assets-tools",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "characters": "node characters.mjs",
+    "polyhaven": "node polyhaven.mjs",
+    "textures": "node textures.mjs",
+    "sketchfab": "node sketchfab.mjs",
+    "catalog": "node catalog.mjs",
+    "validate": "node validate.mjs"
+  },
+  "dependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "meshoptimizer": "^1.3.0",
+    "sharp": "^0.35.6",
+    "three": "^0.187.0"
+  }
+}
