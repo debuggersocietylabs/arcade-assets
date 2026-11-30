@@ -5,7 +5,8 @@ Realistic 3D models, characters, animations, textures and skies shared by the ga
 https://debuggersocietylabs.github.io/arcade-assets/ (index: [`catalog.json`](catalog.json), attribution: [`CREDITS.md`](CREDITS.md)).
 
 ## Publishing
-Settings → Pages → Source: **Deploy from a branch** → `main` / `(root)`. Every push to `main` republishes the site.
+Settings → Pages → Source: **GitHub Actions**. `.github/workflows/pages.yml` republishes the site on every push to `main`
+(everything except `tools/`).
 
 ## Adding assets
 ```bash
