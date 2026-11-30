@@ -2761,6 +2761,34 @@
    ]
   },
   {
+   "id": "vehicles/bokaroo-classic.lod",
+   "category": "vehicle",
+   "name": "Bokaroo '67 - Low poly model",
+   "file": "vehicles/bokaroo-classic.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/bokaroo-67-low-poly-model-22015d1863d6455aa31cfd738b972c50",
+   "lod": true,
+   "bytes": 560340,
+   "triangles": 5410,
+   "size": [
+    4.51,
+    1.93,
+    2.16
+   ],
+   "minY": 0.02,
+   "nodes": [
+    "Bokaroo67_Body_BUCKAROO_67_Bodymat_0",
+    "Bokaroo67_Bumper_rear_UCB_BOTTOM_0",
+    "Bokaroo67_Reverse_UCB_Lights_and_Glass_0",
+    "Bokaroo67_rear_door_glass_UCB_Lights_and_Glass_Transperent_0",
+    "Bokaroo67_Interior_UCB_Interiors_2_0",
+    "Bokaroo67_WheelStock_FL_RO1a_Tire_0",
+    "Bokaroo67_Numberplate_Rear_Numberplates_Misk_U_0",
+    "Bokaroo67_Body_Badges_Carbadges_misc_U_0"
+   ]
+  },
+  {
    "id": "vehicles/canyon-taxi",
    "category": "vehicle",
    "name": "Canyon '75 Taxi - Low poly model",
@@ -2840,6 +2868,34 @@
    ]
   },
   {
+   "id": "vehicles/canyon-taxi.lod",
+   "category": "vehicle",
+   "name": "Canyon '75 Taxi - Low poly model",
+   "file": "vehicles/canyon-taxi.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/canyon-75-taxi-low-poly-model-9e8f92a215784f3d8aaaaeab1bef54c4",
+   "lod": true,
+   "bytes": 481004,
+   "triangles": 4023,
+   "size": [
+    5.3,
+    1.82,
+    2.12
+   ],
+   "minY": 0.01,
+   "nodes": [
+    "Canyon75_Body_Canyon75_Bodymat_0",
+    "Canyon75_Suspension_UCB_BOTTOM_0",
+    "Canyon75_Windshield_UCB_Lights_and_Glass_Transperent_0",
+    "Canyon75_Interior_UCB_Interiors_2_0",
+    "Canyon75_Headlights_UCB_Lights_and_Glass_0",
+    "Canyon75_WheelStock_FL_RB1c_Tire_1k_0",
+    "Canyon75_Numberplate_Rear_Numberplates_Misk_U_0",
+    "Canyon75_Body_Badges_Carbadges_misc_U_0"
+   ]
+  },
+  {
    "id": "vehicles/classic-motorcycle",
    "category": "vehicle",
    "name": "Honda CB 750 F Super Sport 1970💛",
@@ -2881,6 +2937,46 @@
     "Object_22",
     "Object_23",
     "Object_24"
+   ]
+  },
+  {
+   "id": "vehicles/classic-motorcycle.lod",
+   "category": "vehicle",
+   "name": "Honda CB 750 F Super Sport 1970💛",
+   "file": "vehicles/classic-motorcycle.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "ᗩᒪE᙭. Kᗩ.🚗",
+   "source": "https://sketchfab.com/3d-models/honda-cb-750-f-super-sport-1970-f121301624174b179ca4d50158797b03",
+   "lod": true,
+   "bytes": 501876,
+   "triangles": 7994,
+   "size": [
+    0.84,
+    1.42,
+    2.13
+   ],
+   "minY": 0,
+   "nodes": [
+    "Object_2",
+    "Object_3",
+    "Object_4",
+    "Object_5",
+    "Object_6",
+    "Object_7",
+    "Object_9",
+    "Object_10",
+    "Object_12",
+    "Object_13",
+    "Object_14",
+    "Object_15",
+    "Object_16",
+    "Object_17",
+    "Object_18",
+    "Object_19",
+    "Object_20",
+    "Object_21",
+    "Object_22",
+    "Object_23"
    ]
   },
   {
@@ -2963,6 +3059,34 @@
    ]
   },
   {
+   "id": "vehicles/conquer-pickup.lod",
+   "category": "vehicle",
+   "name": "Conquer '89 Pickup - Low poly model",
+   "file": "vehicles/conquer-pickup.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/conquer-89-pickup-low-poly-model-6c48c94be8974dc7a5932f697c0ba68f",
+   "lod": true,
+   "bytes": 465636,
+   "triangles": 4000,
+   "size": [
+    5.18,
+    1.84,
+    2.08
+   ],
+   "minY": 0.03,
+   "nodes": [
+    "CnqerP89_Body_CnqerP89_Bodymat_0",
+    "CnqerP89_front_bumper_UCB_BOTTOM_0",
+    "CnqerP89_Rear_glass_UCB_Lights_and_Glass_Transperent_0",
+    "CnqerP89_Interior_UCB_Interiors_2_0",
+    "CnqerP89_Headlights_UCB_Lights_and_Glass_0",
+    "CnqerP89_WheelStock_FL_RB1c_Tire_1k_0",
+    "CnqerP89_NP_Stock_Rear_Numberplates_Misk_U_0",
+    "CnqerP89_Trunkdoor_Badges_Carbadges_misc_U_0"
+   ]
+  },
+  {
    "id": "vehicles/covered-car",
    "category": "vehicle",
    "name": "Covered Car",
@@ -2984,6 +3108,27 @@
     "covered_car_wheel_03",
     "covered_car_wheel_04",
     "covered_car"
+   ]
+  },
+  {
+   "id": "vehicles/covered-car.lod",
+   "category": "vehicle",
+   "name": "Covered Car",
+   "file": "vehicles/covered-car.lod.glb",
+   "license": "CC0-1.0",
+   "author": "MP (Poly Haven)",
+   "source": "https://polyhaven.com/a/covered_car",
+   "lod": true,
+   "bytes": 179556,
+   "triangles": 3484,
+   "size": [
+    1.79,
+    1.41,
+    4.38
+   ],
+   "minY": 0.01,
+   "nodes": [
+    "covered_car_wheel_01"
    ]
   },
   {
@@ -3046,6 +3191,35 @@
     "Object_40",
     "wheel_004_rims_0",
     "wheel_004_tire_0"
+   ]
+  },
+  {
+   "id": "vehicles/delivery-van.lod",
+   "category": "vehicle",
+   "name": "French delivery van - Low poly model",
+   "file": "vehicles/delivery-van.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/french-delivery-van-low-poly-model-a350a422d200485ea57778dc42139edc",
+   "lod": true,
+   "bytes": 344000,
+   "triangles": 6754,
+   "size": [
+    165.12,
+    87.17,
+    79.69
+   ],
+   "minY": -0.23,
+   "nodes": [
+    "body_body_0",
+    "lihgts_light_0",
+    "chrome_chrome_0",
+    "void_void_0",
+    "glass_glass_0",
+    "bottom_Material #361_0",
+    "decals_Material #362_0",
+    "wheel_01_rims_0",
+    "wheel_01_tire_0"
    ]
   },
   {
@@ -3128,6 +3302,34 @@
    ]
   },
   {
+   "id": "vehicles/doutrive-classic.lod",
+   "category": "vehicle",
+   "name": "Doutrive '78 - Low poly model",
+   "file": "vehicles/doutrive-classic.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/doutrive-78-low-poly-model-30700a84311c4bea9ef722f0773ce92a",
+   "lod": true,
+   "bytes": 513604,
+   "triangles": 4311,
+   "size": [
+    4.61,
+    1.37,
+    1.73
+   ],
+   "minY": 0.01,
+   "nodes": [
+    "DOUTRIVE78_Body_DOUTRIVE78_bodymat_0",
+    "DOUTRIVE78_BUMPER_REAR_UCB_BOTTOM_0",
+    "DOUTRIVE78_Headlights_Glass_UCB_Lights_and_Glass_Transperent_0",
+    "DOUTRIVE78_Interior_UCB_Interiors_1_0",
+    "DOUTRIVE78_Blinkers_UCB_Lights_and_Glass_0",
+    "DOUTRIVE78_WheelStock_FL_RB1c_Tire_1k_0",
+    "DOUTRIVE78_Numberplates_Rear_Numberplates_Misk_U_0",
+    "DOUTRIVE78_DOOR_TRUNK_Badges_Carbadges_misc_U_0"
+   ]
+  },
+  {
    "id": "vehicles/fairheaven-police",
    "category": "vehicle",
    "name": "Fairheaven LT '80 Cop Cruiser - Low poly model",
@@ -3204,6 +3406,34 @@
     "Fairheaven_LT80_Glass_Passanger002",
     "Object_58",
     "Fairheaven_LT80_Glass_Passanger002_UCB_Lights_and_Glass_Transperent_0"
+   ]
+  },
+  {
+   "id": "vehicles/fairheaven-police.lod",
+   "category": "vehicle",
+   "name": "Fairheaven LT '80 Cop Cruiser - Low poly model",
+   "file": "vehicles/fairheaven-police.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/fairheaven-lt-80-cop-cruiser-low-poly-model-61766c1e6e1e4b2b803c174f33433a74",
+   "lod": true,
+   "bytes": 416616,
+   "triangles": 3937,
+   "size": [
+    5.03,
+    1.47,
+    1.82
+   ],
+   "minY": 0.02,
+   "nodes": [
+    "Fairheaven_LT80_Lightbar_UCB_BOTTOM_GT_0",
+    "Fairheaven_LT80_WheelStamp_FL_RB1c_Tire_1k_0",
+    "Fairheaven_LT80_Cop_Numberplate_Rear_Numberplates_Misk_U_0",
+    "Fairheaven_LT80_Lightbar_Glass_UCB_Lights_and_Glass_Transperent_0",
+    "Fairheaven_LT80_Brakelights001_UCB_Lights_and_Glass_0",
+    "Fairheaven_LT80_Front_Plate001_Fairheaven_LT80_Bodymat_0",
+    "Fairheaven_LT80_Front_Plate_Badges001_Carbadges_misc_U_0",
+    "Fairheaven_LT80_Interior001_UCB_Interior_Trim_0"
    ]
   },
   {
@@ -3286,6 +3516,34 @@
    ]
   },
   {
+   "id": "vehicles/fairheaven-sedan.lod",
+   "category": "vehicle",
+   "name": "Fairheaven LT '80 - Low poly model",
+   "file": "vehicles/fairheaven-sedan.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/fairheaven-lt-80-low-poly-model-e2678da920cc4be68dbc193727919ffb",
+   "lod": true,
+   "bytes": 412256,
+   "triangles": 4060,
+   "size": [
+    4.99,
+    1.34,
+    1.82
+   ],
+   "minY": 0.01,
+   "nodes": [
+    "Fairheaven_LT80_Hood_Fairheaven_LT80_Bodymat_0",
+    "Fairheaven_LT80_bumper_rear_UCB_BOTTOM_GT_0",
+    "Fairheaven_LT80_Taillights_Glass_UCB_Lights_and_Glass_Transperent_0",
+    "Fairheaven_LT80_Headlights_UCB_Lights_and_Glass_0",
+    "Fairheaven_LT80_WheelHubcaps_FL_RB1c_Tire_1k_0",
+    "Fairheaven_LT80_Numberplate_Rear_Numberplates_Misk_U_0",
+    "Fairheaven_LT80_trunk_door_Badges_Carbadges_misc_U_0",
+    "Fairheaven_LT80_Interior_Trim_UCB_Interior_Trim_0"
+   ]
+  },
+  {
    "id": "vehicles/fairheaven-taxi",
    "category": "vehicle",
    "name": "Fairheaven LT '80 Taxi - Low poly model",
@@ -3365,6 +3623,34 @@
    ]
   },
   {
+   "id": "vehicles/fairheaven-taxi.lod",
+   "category": "vehicle",
+   "name": "Fairheaven LT '80 Taxi - Low poly model",
+   "file": "vehicles/fairheaven-taxi.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/fairheaven-lt-80-taxi-low-poly-model-7da68ec2677f4abd8e31e9998b497a67",
+   "lod": true,
+   "bytes": 452572,
+   "triangles": 3949,
+   "size": [
+    5.03,
+    1.44,
+    1.82
+   ],
+   "minY": 0.01,
+   "nodes": [
+    "Fairheaven_LT80_TaxiBeacon_UCB_BOTTOM_GT_0",
+    "Fairheaven_LT80_WheelStock_FL_RB1c_Tire_1k_0",
+    "Fairheaven_LT80_Taxi_Numberplate_Front_Numberplates_Misk_U_0",
+    "Fairheaven_LT80_Brakelights002_UCB_Lights_and_Glass_0",
+    "Fairheaven_LT80_Front_Plate002_Fairheaven_LT80_Bodymat_0",
+    "Fairheaven_LT80_Front_Plate_Badges002_Carbadges_misc_U_0",
+    "Fairheaven_LT80_Glass_Body002_UCB_Lights_and_Glass_Transperent_0",
+    "Fairheaven_LT80_Interior002_UCB_Interior_Trim_0"
+   ]
+  },
+  {
    "id": "vehicles/fairheaven-wagon",
    "category": "vehicle",
    "name": "Fairheaven SW '84 - Low poly model",
@@ -3441,6 +3727,34 @@
     "Fairheaven_LT84_Front_Plate_Inner001",
     "Object_58",
     "Fairheaven_LT84_Front_Plate_Inner001_UCB_BOTTOM_GT_0"
+   ]
+  },
+  {
+   "id": "vehicles/fairheaven-wagon.lod",
+   "category": "vehicle",
+   "name": "Fairheaven SW '84 - Low poly model",
+   "file": "vehicles/fairheaven-wagon.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/fairheaven-sw-84-low-poly-model-aa0becb6e854422596cac6b21bf79787",
+   "lod": true,
+   "bytes": 445144,
+   "triangles": 3936,
+   "size": [
+    5.01,
+    1.39,
+    1.86
+   ],
+   "minY": 0.02,
+   "nodes": [
+    "Fairheaven_LT80_Bottom006_UCB_BOTTOM_GT_0",
+    "Fairheaven_LT80_Brakelights006_UCB_Lights_and_Glass_0",
+    "Fairheaven_LT80_Glass_Driver007_UCB_Lights_and_Glass_Transperent_0",
+    "Fairheaven_LT80_Interior_Trim005_UCB_Interior_Trim_0",
+    "Fairheaven_SW84_Numberplate_Front001_Numberplates_Misk_U_0",
+    "Fairheaven_LT84_Bumper_Rear001_Fairheaven_LT80_Bodymat_0",
+    "Fairheaven_LT84_Front_Plate_Badges001_Carbadges_misc_U_0",
+    "Fairheaven_LT80_WheelStock_FL002_RB1c_Tire_1k_0"
    ]
   },
   {
@@ -3547,6 +3861,34 @@
    ]
   },
   {
+   "id": "vehicles/hazer-turbo.lod",
+   "category": "vehicle",
+   "name": "Hazer Turbo '81 - Low poly model",
+   "file": "vehicles/hazer-turbo.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/hazer-turbo-81-low-poly-model-ef6411864cd24046aad6ae75dbdb7ea7",
+   "lod": true,
+   "bytes": 495328,
+   "triangles": 4332,
+   "size": [
+    4.19,
+    1.11,
+    1.95
+   ],
+   "minY": 0.01,
+   "nodes": [
+    "Hazer81Turbo_body_DSV2581_bodymat_0",
+    "Hazer81Turbo_Trunk_door_UCB_BOTTOM_0",
+    "Hazer81Turbo_Interior_UCB_Interiors_1_0",
+    "Hazer81Turbo_Headlights_Glass_UCB_Lights_and_Glass_Transperent_0",
+    "Hazer81Turbo_Taillight_Glass_UCB_Lights_and_Glass_0",
+    "Hazer81Turbo_WheelStock_FL_RB1c_Tire_1k_0",
+    "Hazer81Turbo_Bumper_Rear_Numberplates_Numberplates_Misk_U_0",
+    "Hazer81Turbo_Bumper_Rear_Badges_Carbadges_misc_U_0"
+   ]
+  },
+  {
    "id": "vehicles/illinois-police",
    "category": "vehicle",
    "name": "Illinois '90 Police cruiser - Low poly model",
@@ -3623,6 +3965,34 @@
     "Illinois90_Bullbar",
     "Object_58",
     "Illinois90_Bullbar_UCB_BOTTOM_0"
+   ]
+  },
+  {
+   "id": "vehicles/illinois-police.lod",
+   "category": "vehicle",
+   "name": "Illinois '90 Police cruiser - Low poly model",
+   "file": "vehicles/illinois-police.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/illinois-90-police-cruiser-low-poly-model-dc81625478a744649b210c7f248b0b6a",
+   "lod": true,
+   "bytes": 484576,
+   "triangles": 4022,
+   "size": [
+    5.2,
+    1.54,
+    2.08
+   ],
+   "minY": 0.01,
+   "nodes": [
+    "Illinois90_SUSPENSION_UCB_BOTTOM_0",
+    "Illinois90_Body_Illinois90_Bodymat_0",
+    "Illinois90_Headlights_Glass_UCB_Lights_and_Glass_Transperent_0",
+    "Illinois90_Interior_UCB_Interiors_2_0",
+    "Illinois90_Lightbar_UCB_Lights_and_Glass_0",
+    "Illinois90_WheelStock_FL_RB1c_Tire_1k_0",
+    "Illinois90_Trunkdoor_Badges_Carbadges_misc_U_0",
+    "Illinois90Cop_Trunkdoor_Numberplates_Numberplates_Misk_U_0"
    ]
   },
   {
@@ -3705,6 +4075,34 @@
    ]
   },
   {
+   "id": "vehicles/jetski-trailer.lod",
+   "category": "vehicle",
+   "name": "UNDERPOLY: Free Jet-Ski + Trailer",
+   "file": "vehicles/jetski-trailer.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "UNDERPOLY Project",
+   "source": "https://sketchfab.com/3d-models/underpoly-free-jet-ski-trailer-c9e324b0a9284904b4a442080fc2a6ef",
+   "lod": true,
+   "bytes": 460536,
+   "triangles": 8468,
+   "size": [
+    7.7,
+    1.6,
+    4.12
+   ],
+   "minY": -0.5,
+   "nodes": [
+    "V1_JetSkiTrailer_1_Stand_1_VehiclesGeneric_0",
+    "V1_JetSkiTrailer_1_Lights_1_Trailer_ReverseLights_0",
+    "V1_JetSkiTrailer_1_Lights_1_Trailer_TailLights_0",
+    "V1_JetSkiTrailer_1_Lights_1_Trailer_TurnLight_R_0",
+    "V1_JetSkiTrailer_1_Lights_1_VehiclesGlass_0",
+    "V1_JetSki_1_Body_1_Vehicle_Elements_1_0",
+    "V1_JetSki_1_Body_2_Vehicle_Elements_2_0",
+    "V1_JetSki_1_Body_3_Vehicle_Elements_3_0"
+   ]
+  },
+  {
    "id": "vehicles/kiri-hatchback",
    "category": "vehicle",
    "name": "Kiri '86 - Low poly model",
@@ -3784,6 +4182,34 @@
    ]
   },
   {
+   "id": "vehicles/kiri-hatchback.lod",
+   "category": "vehicle",
+   "name": "Kiri '86 - Low poly model",
+   "file": "vehicles/kiri-hatchback.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/kiri-86-low-poly-model-5c17c582ef9549798f694b660feea42a",
+   "lod": true,
+   "bytes": 468084,
+   "triangles": 4256,
+   "size": [
+    4.31,
+    1.3,
+    1.76
+   ],
+   "minY": 0.01,
+   "nodes": [
+    "kiri86_Body_kiri86_Bodymat_0",
+    "kiri86_Bottom_UCB_BOTTOM_GT_0",
+    "kiri86_Headlights_Glass_UCB_Lights_and_Glass_Transperent_0",
+    "kiri86_Interior_UCB_Interior_Trim_0",
+    "kiri86_Headlights_UCB_Lights_and_Glass_0",
+    "kiri86_Numberplates_Rear_Numberplates_Misk_U_0",
+    "kiri86_Body_Badges_Carbadges_misc_U_0",
+    "kiri86_Wheel_FL_RB1c_Tire_1k_0"
+   ]
+  },
+  {
    "id": "vehicles/kiri-modern",
    "category": "vehicle",
    "name": "Kiri '10 - Low poly model",
@@ -3860,6 +4286,34 @@
     "Kiri10_Taillights_Glass",
     "Object_58",
     "Kiri10_Taillights_Glass_UCB_Lights_and_Glass_Transperent_0"
+   ]
+  },
+  {
+   "id": "vehicles/kiri-modern.lod",
+   "category": "vehicle",
+   "name": "Kiri '10 - Low poly model",
+   "file": "vehicles/kiri-modern.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/kiri-10-low-poly-model-7fd6e15785fa4aa9bfd6e31eb7c97ba6",
+   "lod": true,
+   "bytes": 453384,
+   "triangles": 4453,
+   "size": [
+    4.36,
+    1.48,
+    1.7
+   ],
+   "minY": 0,
+   "nodes": [
+    "Kiri10_body_Kiri10_bodymat_0",
+    "Kiri10_interior_UCB_Interiors_2_0",
+    "Kiri10_Bottom_UCB_BOTTOM_LT_0",
+    "Kiri10_glass_Body_UCB_Lights_and_Glass_Transperent_0",
+    "Kiri10_Brakelights_UCB_Lights_and_Glass_0",
+    "Kiri10_WheelStock_FL_RB1c_Tire_1k_0",
+    "Kiri10_Numberplate_Front_Numberplates_Misk_U_0",
+    "Kiri10_Body_Badges_Carbadges_misc_U_0"
    ]
   },
   {
@@ -4021,6 +4475,62 @@
    ]
   },
   {
+   "id": "vehicles/lct-van-modern.lod",
+   "category": "vehicle",
+   "name": "LCT 3000 '07- Low poly model",
+   "file": "vehicles/lct-van-modern.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/lct-3000-07-low-poly-model-3be03b6a43aa41898c9ca806b8787052",
+   "lod": true,
+   "bytes": 484604,
+   "triangles": 4038,
+   "size": [
+    5.86,
+    2.84,
+    2.26
+   ],
+   "minY": 0,
+   "nodes": [
+    "LCT300007_BUMPER_FRONT_UCB_BOTTOM_0",
+    "LCT300007_Glass_Driver_UCB_Lights_and_Glass_Transperent_0",
+    "LCT300007_interior_UCB_Interiors_2_0",
+    "LCT300007_Body_LCT13_07_Bodymat_0",
+    "LCT300007_Blinkers_UCB_Lights_and_Glass_0",
+    "LCT300007_WheelStock_FR_RB1c_Tire_1k_0",
+    "LCT300007_Numberplate_front_Numberplates_Misk_U_0",
+    "LCT300007_Body_Badges_Carbadges_misc_U_0"
+   ]
+  },
+  {
+   "id": "vehicles/lct-van.lod",
+   "category": "vehicle",
+   "name": "LCT 3000 '95 - Low poly model",
+   "file": "vehicles/lct-van.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/lct-3000-95-low-poly-model-663a0953c038434a918cb85725c88ffa",
+   "lod": true,
+   "bytes": 491916,
+   "triangles": 4103,
+   "size": [
+    6.02,
+    2.85,
+    2.26
+   ],
+   "minY": -0.01,
+   "nodes": [
+    "LCT300095_Body_lct3000_Bodymat_0",
+    "LCT300095_Windshield_UCB_Lights_and_Glass_Transperent_0",
+    "LCT300095_Bottom_UCB_BOTTOM_0",
+    "LCT300095_Interior_UCB_Interiors_2_0",
+    "LCT300095_Headlights_UCB_Lights_and_Glass_0",
+    "LCT300095_WheelStock_FL_RB1c_Tire_1k_0",
+    "LCT300095_Numberplate_front_Numberplates_Misk_U_0",
+    "LCT300095_Body_Badges_Carbadges_misc_U_0"
+   ]
+  },
+  {
    "id": "vehicles/libeccio-coupe",
    "category": "vehicle",
    "name": "Libeccio V6 '91 - Low poly model",
@@ -4100,6 +4610,34 @@
    ]
   },
   {
+   "id": "vehicles/libeccio-coupe.lod",
+   "category": "vehicle",
+   "name": "Libeccio V6 '91 - Low poly model",
+   "file": "vehicles/libeccio-coupe.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/libeccio-v6-91-low-poly-model-2e14302c06b546b0821af441da718b68",
+   "lod": true,
+   "bytes": 491648,
+   "triangles": 4810,
+   "size": [
+    3.97,
+    1.25,
+    1.81
+   ],
+   "minY": 0.01,
+   "nodes": [
+    "Librecciovr6_Bottom_UCB_BOTTOM_0",
+    "Librecciovr6_Bumper_Rear_Librecciovr6_bodymat_0",
+    "Librecciovr6_Glass_UCB_Lights_and_Glass_Transperent_0",
+    "Librecciovr6_Interior_UCB_Interiors_2_0",
+    "Librecciovr6_Bumper_Front_Blinkers_UCB_Lights_and_Glass_0",
+    "Librecciovr6_WheelStock_FL_RB1c_Tire_1k_0",
+    "Librecciovr6_Numberplates_Rear_Numberplates_Misk_U_0",
+    "Librecciovr6_Body_Badges_Carbadges_misc_U_0"
+   ]
+  },
+  {
    "id": "vehicles/light-aircraft",
    "category": "vehicle",
    "name": "Piper PA-28 Cherokee - General Aviation Aircraft",
@@ -4121,6 +4659,27 @@
     "GLTF_SceneRootNode",
     "world_0",
     "geometry_0_1",
+    "Object_5"
+   ]
+  },
+  {
+   "id": "vehicles/light-aircraft.lod",
+   "category": "vehicle",
+   "name": "Piper PA-28 Cherokee - General Aviation Aircraft",
+   "file": "vehicles/light-aircraft.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "INGSOC1984",
+   "source": "https://sketchfab.com/3d-models/piper-pa-28-cherokee-general-aviation-aircraft-0c65c2677bbc463787905434544f035f",
+   "lod": true,
+   "bytes": 148052,
+   "triangles": 3500,
+   "size": [
+    1,
+    0.33,
+    0.86
+   ],
+   "minY": -0.16,
+   "nodes": [
     "Object_5"
    ]
   },
@@ -4204,6 +4763,34 @@
    ]
   },
   {
+   "id": "vehicles/lightbody-pickup-lifted.lod",
+   "category": "vehicle",
+   "name": "Lightbody Lifted '85 - Low poly model",
+   "file": "vehicles/lightbody-pickup-lifted.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/lightbody-lifted-85-low-poly-model-67beae18c3d24be68f9c8f0ec382d8e3",
+   "lod": true,
+   "bytes": 591948,
+   "triangles": 5846,
+   "size": [
+    4.89,
+    1.78,
+    1.9
+   ],
+   "minY": 0.02,
+   "nodes": [
+    "krmlgtbdy85_Bumper_Rear_UCB_BOTTOM_0",
+    "krmlgtbdy85_Body_krmlgtbdy85_Bodymat_0",
+    "krmlgtbdy85_Interior_UCB_Interiors_1_0",
+    "krmlgtbdy85_Headlights_Glass_UCB_Lights_and_Glass_Transperent_0",
+    "krmlgtbdy85_Headlights_UCB_Lights_and_Glass_0",
+    "krmlgtbdy85_WheelStock_FL_RO1a_Tire_0",
+    "krmlgtbdy85_Numberplates_Rear_Numberplates_Misk_U_0",
+    "krmlgtbdy85_Trunk_door_Badges_Carbadges_misc_U_0"
+   ]
+  },
+  {
    "id": "vehicles/lightbody-utility",
    "category": "vehicle",
    "name": "Lightbody '90 MD Utility - Low poly model",
@@ -4280,6 +4867,34 @@
     "UTLTRUCK90_Bullbar_A",
     "Object_58",
     "UTLTRUCK90_Bullbar_A_UCB_BOTTOM_0"
+   ]
+  },
+  {
+   "id": "vehicles/lightbody-utility.lod",
+   "category": "vehicle",
+   "name": "Lightbody '90 MD Utility - Low poly model",
+   "file": "vehicles/lightbody-utility.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/lightbody-90-md-utility-low-poly-model-d3aca50a8f2b4917bb9f4ce2bf1ccfe5",
+   "lod": true,
+   "bytes": 511372,
+   "triangles": 4335,
+   "size": [
+    5.35,
+    1.63,
+    1.98
+   ],
+   "minY": 0.04,
+   "nodes": [
+    "UTLTRUCK90_Bumper_Front_UTLTRUCK90_Bodymat_0",
+    "UTLTRUCK90_Interior_UCB_Interiors_1_0",
+    "UTLTRUCK90_Glass_Rear_UCB_Lights_and_Glass_Transperent_0",
+    "UTLTRUCK90_bottom_UCB_BOTTOM_0",
+    "UTLTRUCK90_Headlights_UCB_Lights_and_Glass_0",
+    "UTLTRUCK90_WheelStock_FL_RB1c_Tire_1k_0",
+    "UTLTRUCK90_Numberplate_Front_Numberplates_Misk_U_0",
+    "UTLTRUCK90_Badges_Body_Carbadges_misc_U_0"
    ]
   },
   {
@@ -4362,6 +4977,34 @@
    ]
   },
   {
+   "id": "vehicles/md-armored.lod",
+   "category": "vehicle",
+   "name": "MD '84 Armored - Low poly model",
+   "file": "vehicles/md-armored.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/md-84-armored-low-poly-model-26e809cce40e4359a3199649f12ef295",
+   "lod": true,
+   "bytes": 526596,
+   "triangles": 4726,
+   "size": [
+    6.34,
+    2.56,
+    2.59
+   ],
+   "minY": 0,
+   "nodes": [
+    "MD84Armored_Bottom_UCB_BOTTOM_0",
+    "MD84Armored_Headlights_Glass_UCB_Lights_and_Glass_Transperent_0",
+    "MD84Armored_Interior_UCB_Interiors_2_0",
+    "MD84Armored_Body_MD84Armored_Bodymat_0",
+    "MD84Armored_Headlights_UCB_Lights_and_Glass_0",
+    "MD84Armored_WheelStock_FL_RB1c_Tire_1k_0",
+    "MD84Armored_Numberplate_Front_Numberplates_Misk_U_0",
+    "MD84Armored_Hood_Badges_Carbadges_misc_U_0"
+   ]
+  },
+  {
    "id": "vehicles/milano-coupe",
    "category": "vehicle",
    "name": "Milano '95 - Low poly model",
@@ -4438,6 +5081,34 @@
     "Milano95_Steering_Wheel",
     "Object_58",
     "Milano95_Steering_Wheel_UCB_Interiors_2_0"
+   ]
+  },
+  {
+   "id": "vehicles/milano-coupe.lod",
+   "category": "vehicle",
+   "name": "Milano '95 - Low poly model",
+   "file": "vehicles/milano-coupe.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/milano-95-low-poly-model-122a22d210234596ad23623588d0d166",
+   "lod": true,
+   "bytes": 455212,
+   "triangles": 4133,
+   "size": [
+    3.85,
+    1.43,
+    1.92
+   ],
+   "minY": 0,
+   "nodes": [
+    "Milano95_Suspension_UCB_BOTTOM_0",
+    "Milano95_interior_UCB_Interiors_2_0",
+    "Milano95_Body_Milano95_Bodymat_0",
+    "Milano95_Headlights_Glass_UCB_Lights_and_Glass_Transperent_0",
+    "Milano95_Headlights_UCB_Lights_and_Glass_0",
+    "Milano95_WheelStock_FL_RB1c_Tire_1k_0",
+    "Milano95_Numberplates_Rear_Numberplates_Misk_U_0",
+    "Milano95_Body_Badges_Carbadges_misc_U_0"
    ]
   },
   {
@@ -4520,6 +5191,34 @@
    ]
   },
   {
+   "id": "vehicles/negotiator-police.lod",
+   "category": "vehicle",
+   "name": "Negotiator '80 Cop Cruiser - Low poly model",
+   "file": "vehicles/negotiator-police.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/negotiator-80-cop-cruiser-low-poly-model-945fd09f513f4d1ab19b6388a7ea7323",
+   "lod": true,
+   "bytes": 476712,
+   "triangles": 3917,
+   "size": [
+    4.96,
+    1.53,
+    1.86
+   ],
+   "minY": 0.01,
+   "nodes": [
+    "Negotiator80_Glass_back_UCB_Lights_and_Glass_Transperent_0",
+    "Negotiator80_Hood_Negotiator80_Bodymat_0",
+    "Negotiator80_suspension_UCB_BOTTOM_0",
+    "Negotiator80_Interior_UCB_Interiors_2_0",
+    "Negotiator80_Lightbar_UCB_Lights_and_Glass_0",
+    "Negotiator80_WheelStock_FL_RB1c_Tire_1k_0",
+    "Negotiator80_Trunk_door_Badges_Carbadges_misc_U_0",
+    "Negotiator80Cop_Numberplate_front_Numberplates_Misk_U_0"
+   ]
+  },
+  {
    "id": "vehicles/negotiator-sedan",
    "category": "vehicle",
    "name": "Negotiator '80 - Low poly model",
@@ -4596,6 +5295,34 @@
     "Negotiator80_Blinkers",
     "Object_58",
     "Negotiator80_Blinkers_UCB_Lights_and_Glass_0"
+   ]
+  },
+  {
+   "id": "vehicles/negotiator-sedan.lod",
+   "category": "vehicle",
+   "name": "Negotiator '80 - Low poly model",
+   "file": "vehicles/negotiator-sedan.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/negotiator-80-low-poly-model-892b2684fb37442299bfad9222cf331c",
+   "lod": true,
+   "bytes": 467356,
+   "triangles": 3926,
+   "size": [
+    4.92,
+    1.39,
+    1.86
+   ],
+   "minY": 0,
+   "nodes": [
+    "Negotiator80_Glass_back_UCB_Lights_and_Glass_Transperent_0",
+    "Negotiator80_Hood_Negotiator80_Bodymat_0",
+    "Negotiator80_suspension_UCB_BOTTOM_0",
+    "Negotiator80_Interior_UCB_Interiors_2_0",
+    "Negotiator80_Headlights_UCB_Lights_and_Glass_0",
+    "Negotiator80_WheelStock_FL_RB1c_Tire_1k_0",
+    "Negotiator80_Numberplate_rear_Numberplates_Misk_U_0",
+    "Negotiator80_Trunk_door_Badges_Carbadges_misc_U_0"
    ]
   },
   {
@@ -4678,6 +5405,34 @@
    ]
   },
   {
+   "id": "vehicles/phoenix-muscle.lod",
+   "category": "vehicle",
+   "name": "Phoenix 455 '71 - Low poly model",
+   "file": "vehicles/phoenix-muscle.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/phoenix-455-71-low-poly-model-955edc733c6d44fabc0ad7c246a15896",
+   "lod": true,
+   "bytes": 484236,
+   "triangles": 4229,
+   "size": [
+    4.85,
+    1.32,
+    2.07
+   ],
+   "minY": 0.02,
+   "nodes": [
+    "Phoenix445_Body_Phoenix445_Bodymat_0",
+    "Phoenix445_Bumper_rear_UCB_BOTTOM_0",
+    "Phoenix445_Glass_Passenger_UCB_Lights_and_Glass_Transperent_0",
+    "Phoenix445_Interior_UCB_Interiors_2_0",
+    "Phoenix445_Reverse_UCB_Lights_and_Glass_0",
+    "Phoenix445_WheelStock_FL_RB1c_Tire_1k_0",
+    "Phoenix455_np_Numberplates_Misk_U_0",
+    "Phoenix445_Body_Badges_Carbadges_misc_U_0"
+   ]
+  },
+  {
    "id": "vehicles/riverside-sedan",
    "category": "vehicle",
    "name": "Riverside '88 - Low poly model",
@@ -4754,6 +5509,34 @@
     "Riverside88_Glass_Passenger",
     "Object_58",
     "Riverside88_Glass_Passenger_UCB_Lights_and_Glass_Transperent_0"
+   ]
+  },
+  {
+   "id": "vehicles/riverside-sedan.lod",
+   "category": "vehicle",
+   "name": "Riverside '88 - Low poly model",
+   "file": "vehicles/riverside-sedan.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/riverside-88-low-poly-model-8509a7f82665442592627940b7a1cfab",
+   "lod": true,
+   "bytes": 447848,
+   "triangles": 3964,
+   "size": [
+    4.9,
+    1.3,
+    1.9
+   ],
+   "minY": 0.01,
+   "nodes": [
+    "Riverside88_Body_Riverside88_Bodymat_0",
+    "Riverside88_Bumper_Front_inner_UCB_BOTTOM_0",
+    "Riverside88_Headlights_Glass_UCB_Lights_and_Glass_Transperent_0",
+    "Riverside88_Brakelights_UCB_Lights_and_Glass_0",
+    "Riverside88_Interior_UCB_Interiors_2_0",
+    "Riverside88_WheelStock_FL_RB1c_Tire_1k_0",
+    "Riverside88_Numberplate_rear_Numberplates_Misk_U_0",
+    "Riverside88_Trunk_door_Badges_Carbadges_misc_U_0"
    ]
   },
   {
@@ -4836,6 +5619,34 @@
    ]
   },
   {
+   "id": "vehicles/saba-police-interceptor.lod",
+   "category": "vehicle",
+   "name": "Saba V12 '95 Interceptor - Low poly model",
+   "file": "vehicles/saba-police-interceptor.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/saba-v12-95-interceptor-low-poly-model-63aa215521334cef9c4d8c4c391252ad",
+   "lod": true,
+   "bytes": 517964,
+   "triangles": 4582,
+   "size": [
+    4.55,
+    1.48,
+    2.16
+   ],
+   "minY": 0.02,
+   "nodes": [
+    "Saba95_Body_Saba95_Bodymat_0",
+    "Saba95_Trunkdoor_UCB_BOTTOM_0",
+    "Saba95_Body_Glass_UCB_Lights_and_Glass_Transperent_0",
+    "Saba95_Interior_UCB_Interiors_1_0",
+    "Saba95_Headlights_UCB_Lights_and_Glass_0",
+    "Saba95_WheelSport_FL_RB1c_Tire_1k_0",
+    "Saba95_Hood_Badges_Carbadges_misc_U_0",
+    "Saba95Cop_Rear_Bumper_Numberplates_Numberplates_Misk_U_0"
+   ]
+  },
+  {
    "id": "vehicles/saba-supercar",
    "category": "vehicle",
    "name": "Saba V12 '95 - Low poly model",
@@ -4912,6 +5723,34 @@
     "Saba95_Glass_Driver",
     "Object_58",
     "Saba95_Glass_Driver_UCB_Lights_and_Glass_Transperent_0"
+   ]
+  },
+  {
+   "id": "vehicles/saba-supercar.lod",
+   "category": "vehicle",
+   "name": "Saba V12 '95 - Low poly model",
+   "file": "vehicles/saba-supercar.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/saba-v12-95-low-poly-model-3ab977050c334c13b6abb5de078b4957",
+   "lod": true,
+   "bytes": 503192,
+   "triangles": 4803,
+   "size": [
+    4.5,
+    1.29,
+    2.16
+   ],
+   "minY": 0.01,
+   "nodes": [
+    "Saba95_Body_Saba95_Bodymat_0",
+    "Saba95_Trunkdoor_UCB_BOTTOM_0",
+    "Saba95_Body_Glass_UCB_Lights_and_Glass_Transperent_0",
+    "Saba95_Interior_UCB_Interiors_1_0",
+    "Saba95_Headlights_UCB_Lights_and_Glass_0",
+    "Saba95_WheelStock_FL_RB1c_Tire_1k_0",
+    "Saba95_Rear_Bumper_Numberplates_Numberplates_Misk_U_0",
+    "Saba95_Hood_Badges_Carbadges_misc_U_0"
    ]
   },
   {
@@ -4994,6 +5833,34 @@
    ]
   },
   {
+   "id": "vehicles/shvan-ambulance.lod",
+   "category": "vehicle",
+   "name": "Shvan '92 Ambulance - Low Poly model",
+   "file": "vehicles/shvan-ambulance.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/shvan-92-ambulance-low-poly-model-2856dd3c61f940909dced9a5c0379484",
+   "lod": true,
+   "bytes": 489224,
+   "triangles": 4020,
+   "size": [
+    5.01,
+    2.24,
+    2.33
+   ],
+   "minY": 0.01,
+   "nodes": [
+    "Shvan92_Bumper_rear_UCB_BOTTOM_0",
+    "Shvan92_Windshield_UCB_Lights_and_Glass_Transperent_0",
+    "Shvan92_Interior_UCB_Interiors_1_0",
+    "Shvan92_Body_Shvan92_bodymat_0",
+    "Shvan92_Reverse_UCB_Lights_and_Glass_0",
+    "Shvan92_WheelStock_FL_RB1c_Tire_1k_0",
+    "Shvan92AMB_Numberplate_front_Numberplates_Misk_U_0",
+    "Shvan92_Body_Badges_Carbadges_misc_U_0"
+   ]
+  },
+  {
    "id": "vehicles/shvan-van",
    "category": "vehicle",
    "name": "Shvan '92 - Low poly model",
@@ -5073,6 +5940,34 @@
    ]
   },
   {
+   "id": "vehicles/shvan-van.lod",
+   "category": "vehicle",
+   "name": "Shvan '92 - Low poly model",
+   "file": "vehicles/shvan-van.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/shvan-92-low-poly-model-09d718c9cf72401b8534d265a06a803f",
+   "lod": true,
+   "bytes": 455796,
+   "triangles": 3903,
+   "size": [
+    4.89,
+    1.92,
+    2.33
+   ],
+   "minY": 0,
+   "nodes": [
+    "Shvan92_Bumper_rear_UCB_BOTTOM_0",
+    "Shvan92_Windshield_UCB_Lights_and_Glass_Transperent_0",
+    "Shvan92_Interior_UCB_Interiors_1_0",
+    "Shvan92_Body_Shvan92_bodymat_0",
+    "Shvan92_Reverse_UCB_Lights_and_Glass_0",
+    "Shvan92_WheelStock_FL_RB1c_Tire_1k_0",
+    "Shvan92_Numberplate_front_Numberplates_Misk_U_0",
+    "Shvan92_Body_Badges_Carbadges_misc_U_0"
+   ]
+  },
+  {
    "id": "vehicles/speedboat",
    "category": "vehicle",
    "name": "Speedboat / Racing Motor Boat - Low Poly",
@@ -5093,6 +5988,27 @@
     "root",
     "GLTF_SceneRootNode",
     "tripo_node_479b0737-42fe-4b0e-927c-be96aaa71842_0",
+    "Object_4"
+   ]
+  },
+  {
+   "id": "vehicles/speedboat.lod",
+   "category": "vehicle",
+   "name": "Speedboat / Racing Motor Boat - Low Poly",
+   "file": "vehicles/speedboat.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "wallstreetgoat",
+   "source": "https://sketchfab.com/3d-models/speedboat-racing-motor-boat-low-poly-b14f55c6133447b483a96730f3f61a24",
+   "lod": true,
+   "bytes": 142848,
+   "triangles": 3500,
+   "size": [
+    0.4,
+    0.33,
+    1
+   ],
+   "minY": -0.17,
+   "nodes": [
     "Object_4"
    ]
   },
@@ -5161,6 +6077,28 @@
     "Pneu avant",
     "Pneu avant_Material_0",
     "Vitres",
+    "Vitres_Material.001_0"
+   ]
+  },
+  {
+   "id": "vehicles/sport-aircraft.lod",
+   "category": "vehicle",
+   "name": "Lancair 360 Aircraft – Low Poly",
+   "file": "vehicles/sport-aircraft.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "KidBi-Gaming",
+   "source": "https://sketchfab.com/3d-models/lancair-360-aircraft-low-poly-b54f362a032b4035994ecb9cda9fe746",
+   "lod": true,
+   "bytes": 378932,
+   "triangles": 5573,
+   "size": [
+    1.99,
+    0.49,
+    1.49
+   ],
+   "minY": 0.13,
+   "nodes": [
+    "Amortisseur avant_Material_0",
     "Vitres_Material.001_0"
    ]
   },
@@ -5244,6 +6182,34 @@
    ]
   },
   {
+   "id": "vehicles/tiara-coupe.lod",
+   "category": "vehicle",
+   "name": "Tiara GT '83 - Low Poly model",
+   "file": "vehicles/tiara-coupe.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/tiara-gt-83-low-poly-model-8918b07a427443cd8d1b334d9ad213a5",
+   "lod": true,
+   "bytes": 505452,
+   "triangles": 4518,
+   "size": [
+    4.17,
+    1.25,
+    1.74
+   ],
+   "minY": 0.01,
+   "nodes": [
+    "TiaraGT83_Body_TiaraGT83_Bodymat_0",
+    "TiaraGT83_Bumper_FrontA_inner_UCB_BOTTOM_0",
+    "TiaraGT83_Headlight_Glass_UCB_Lights_and_Glass_Transperent_0",
+    "TiaraGT83_Brakelights_UCB_Lights_and_Glass_0",
+    "TiaraGT83_Interior_UCB_Interiors_2_0",
+    "TiaraGT83_WheelStock_FL_RB1c_Tire_1k_0",
+    "TiaraGT83_Numberplate_Rear_Numberplates_Misk_U_0",
+    "TiaraGT83_Bumper_Front_Badges_Carbadges_misc_U_0"
+   ]
+  },
+  {
    "id": "vehicles/tiara-sports",
    "category": "vehicle",
    "name": "Tiara GT '83 Tuned - Low poly model",
@@ -5320,6 +6286,34 @@
     "TiaraGT83_Glass_Driver",
     "Object_58",
     "TiaraGT83_Glass_Driver_UCB_Lights_and_Glass_Transperent_0"
+   ]
+  },
+  {
+   "id": "vehicles/tiara-sports.lod",
+   "category": "vehicle",
+   "name": "Tiara GT '83 Tuned - Low poly model",
+   "file": "vehicles/tiara-sports.lod.glb",
+   "license": "CC-BY-4.0",
+   "author": "Daniel Zhabotinsky",
+   "source": "https://sketchfab.com/3d-models/tiara-gt-83-tuned-low-poly-model-59a0eaaa2af144b2956957e7032d0221",
+   "lod": true,
+   "bytes": 512152,
+   "triangles": 4577,
+   "size": [
+    4.17,
+    1.19,
+    1.74
+   ],
+   "minY": 0.06,
+   "nodes": [
+    "TiaraGT83_Body_TiaraGT83_Bodymat_0",
+    "TiaraGT83_Headlight_Glass_UCB_Lights_and_Glass_Transperent_0",
+    "TiaraGT83_Brakelights_UCB_Lights_and_Glass_0",
+    "TiaraGT83_Bottom_UCB_BOTTOM_0",
+    "TiaraGT83_Interior_UCB_Interiors_2_0",
+    "TiaraGT83_WheelTuner_FL_RB1c_Tire_1k_0",
+    "TiaraGT83_Bumper_Front_Badges_Carbadges_misc_U_0",
+    "TiaraGT83Tuned_Numberplate_Front_Numberplates_Misk_U_0"
    ]
   },
   {
