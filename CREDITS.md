@@ -8,6 +8,7 @@ Every asset in this repository, grouped by licence and author. CC-BY assets **mu
 ## Daniel Zhabotinsky (CC-BY-4.0)
 - Brownstone Building Set - Low poly model (`buildings/brownstone-set`): https://sketchfab.com/3d-models/brownstone-building-set-low-poly-model-b15e6344acd844eabc823e1cc8332574
 - Downtown Buildings Set - Low Poly model (`buildings/downtown-set`): https://sketchfab.com/3d-models/downtown-buildings-set-low-poly-model-7378e7fb9c914c39880d9913a6f4e1d6
+- Downtown towers (9 buildings carved from the Downtown Buildings Set) (`buildings/downtown-towers`): https://sketchfab.com/3d-models/downtown-buildings-set-low-poly-model-7378e7fb9c914c39880d9913a6f4e1d6
 - Industrial Buildings Set - Low poly models (`buildings/industrial-set`): https://sketchfab.com/3d-models/industrial-buildings-set-low-poly-models-e0b0d0342be24e6c923319991a2a4d3d
 - Midcity Buildings Set - Low Poly model (`buildings/midcity-set`): https://sketchfab.com/3d-models/midcity-buildings-set-low-poly-model-d5cbc471d20c4c9da31c3df656648916
 - Rural Buildings Set - Low Poly models (`buildings/rural-set`): https://sketchfab.com/3d-models/rural-buildings-set-low-poly-models-51ab7e74bac347a89725f1d22b928edf
