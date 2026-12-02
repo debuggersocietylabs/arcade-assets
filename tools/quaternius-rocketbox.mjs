@@ -3,18 +3,27 @@
 // Download Standard from the author's page, inspect License.txt (CC0), then pass its GLB.
 import {writeFileSync} from 'node:fs';
 import {Quaternion,Vector3} from 'three';
-import {prune,dedup} from '@gltf-transform/functions';
+import {prune,dedup,resample} from '@gltf-transform/functions';
 import {io,outPath,record} from './lib.mjs';
-const source=await io().read(process.argv[2]);
-const names={pelvis:'Bip01_Pelvis',spine_01:'Bip01_Spine',spine_02:'Bip01_Spine1',spine_03:'Bip01_Spine2',neck_01:'Bip01_Neck',Head:'Bip01_Head'};
-for(const side of ['l','r'])for(const [a,b] of Object.entries({clavicle:'Clavicle',upperarm:'UpperArm',lowerarm:'Forearm',hand:'Hand',thigh:'Thigh',calf:'Calf',foot:'Foot',ball:'Toe0'}))names[`${a}_${side}`]=`Bip01_${side.toUpperCase()}_${b}`;
-const clips={Death01:'fall',Jog_Fwd_Loop:'jog',Sprint_Loop:'sprint_action',Pistol_Aim_Neutral:'pistol_aim',Pistol_Shoot:'pistol_fire',Pistol_Reload:'pistol_reload',Driving_Loop:'drive'};
+import {pathToFileURL} from 'node:url';
+import {resolve} from 'node:path';
+export async function retargetPack(sourcePath, pack = {}) {
+const source=await io().read(sourcePath);
+const names = pack.skeleton === 'kaykit-medium'
+ ? {hips:'Bip01_Pelvis',spine:'Bip01_Spine',chest:'Bip01_Spine2',head:'Bip01_Head'}
+ : {pelvis:'Bip01_Pelvis',spine_01:'Bip01_Spine',spine_02:'Bip01_Spine1',spine_03:'Bip01_Spine2',neck_01:'Bip01_Neck',Head:'Bip01_Head'};
+if(pack.skeleton === 'kaykit-medium') {
+ for(const side of ['l','r'])for(const [a,b]of Object.entries({upperarm:'UpperArm',lowerarm:'Forearm',hand:'Hand',upperleg:'Thigh',lowerleg:'Calf',foot:'Foot',toes:'Toe0'}))names[`${a}.${side}`]=`Bip01_${side.toUpperCase()}_${b}`;
+} else for(const side of ['l','r'])for(const [a,b]of Object.entries({clavicle:'Clavicle',upperarm:'UpperArm',lowerarm:'Forearm',hand:'Hand',thigh:'Thigh',calf:'Calf',foot:'Foot',ball:'Toe0'}))names[`${a}_${side}`]=`Bip01_${side.toUpperCase()}_${b}`;
+const clips=pack.clips ?? {Death01:'fall',Jog_Fwd_Loop:'jog',Sprint_Loop:'sprint_action',Pistol_Aim_Neutral:'pistol_aim',Pistol_Shoot:'pistol_fire',Pistol_Reload:'pistol_reload',Driving_Loop:'drive'};
 const q=a=>new Quaternion().fromArray(a); const v=a=>new Vector3().fromArray(a);
 const srcNodes=source.getRoot().listNodes();const srcMap=new Map(srcNodes.map(n=>[n.getName(),n]));
 const srcRest=new Map(srcNodes.map(n=>[n,{r:n.getRotation(),t:n.getTranslation()}]));
 const srcWorld=new Map(srcNodes.map(n=>[n,{q:q(n.getWorldRotation()),p:v(n.getWorldTranslation())}]));
-const nextBone={pelvis:'spine_01',spine_01:'spine_02',spine_02:'spine_03',spine_03:'neck_01',neck_01:'Head'};
-for(const side of ['l','r'])for(const [a,b] of Object.entries({clavicle:'upperarm',upperarm:'lowerarm',lowerarm:'hand',thigh:'calf',calf:'foot',foot:'ball'}))nextBone[`${a}_${side}`]=`${b}_${side}`;
+const nextBone = pack.skeleton === 'kaykit-medium' ? {hips:'spine',spine:'chest',chest:'head'} : {pelvis:'spine_01',spine_01:'spine_02',spine_02:'spine_03',spine_03:'neck_01',neck_01:'Head'};
+if(pack.skeleton === 'kaykit-medium'){
+ for(const side of ['l','r'])for(const[a,b]of Object.entries({upperarm:'lowerarm',lowerarm:'hand',upperleg:'lowerleg',lowerleg:'foot',foot:'toes'}))nextBone[`${a}.${side}`]=`${b}.${side}`;
+}else for(const side of ['l','r'])for(const[a,b]of Object.entries({clavicle:'upperarm',upperarm:'lowerarm',lowerarm:'hand',thigh:'calf',calf:'foot',foot:'ball'}))nextBone[`${a}_${side}`]=`${b}_${side}`;
 function sample(s,t){
  const times=s.getInput().getArray(),values=s.getOutput().getArray(),size=s.getOutput().getElementSize();
  let i=0;while(i<times.length-2&&times[i+1]<=t)i++;
@@ -39,9 +48,9 @@ for(const gender of ['male','female']){
   const correction=srcWorld.get(sn).q.clone().invert().multiply(calibrated);
   mapped.set(tn,{sn,correction});
  }
- const hip=byName.get('Bip01'),sp=srcMap.get('pelvis');
+ const hip=byName.get('Bip01'),sp=srcMap.get(pack.skeleton === 'kaykit-medium' ? 'hips' : 'pelvis');
  const hipRest=v(hip.getTranslation()),sourceHip=srcWorld.get(sp).p;
- const heightRatio=targetRest.get(byName.get('Bip01_Pelvis')).p.y/sourceHip.y;
+ const heightRatio=pack.motionScale??targetRest.get(byName.get('Bip01_Pelvis')).p.y/sourceHip.y;
  for(const [clip,name]of Object.entries(clips)){
   const animation=source.getRoot().listAnimations().find(a=>a.getName()===clip);
   const duration=Math.max(...animation.listSamplers().map(s=>s.getInput().getMax([])[0]));
@@ -74,7 +83,15 @@ for(const gender of ['male','female']){
   for(const[n,arr]of outputs)track(n,'rotation',arr,'VEC4');track(hip,'translation',positions,'VEC3');
  }
  await doc.transform(prune(),dedup());
- const file=`animations/${gender}-actions.glb`;writeFileSync(outPath(file),await io().writeBinary(doc));
- await record({id:`animation/${gender}-actions`,category:'animation',name:`${gender} retargeted action animations`,file,gender,license:'MIT',author:'Quaternius; Microsoft',source:'https://quaternius.com/packs/universalanimationlibrary.html',notes:'CC0 UAL1 Standard clips retargeted to MIT Rocketbox skeleton. 30fps, in-place locomotion, authored death/aim/fire/reload/drive. See licenses/Quaternius-UAL-LICENSE.txt and Microsoft-Rocketbox-LICENSE.md.'});
+ if (pack.id) await doc.transform(resample({tolerance:1e-4}),prune(),dedup());
+ const suffix=pack.id??'actions';
+ const file=`animations/${gender}-${suffix}.glb`;writeFileSync(outPath(file),await io().writeBinary(doc));
+ await record({id:`animation/${gender}-${suffix}`,category:'animation',name:`${gender} ${pack.label??'retargeted action animations'}`,file,gender,license:'MIT',author:pack.author??'Quaternius; Microsoft',source:pack.source??'https://quaternius.com/packs/universalanimationlibrary.html',notes:pack.notes??'CC0 UAL1 Standard clips retargeted to MIT Rocketbox skeleton. 30fps, in-place locomotion, authored death/aim/fire/reload/drive. See licenses/Quaternius-UAL-LICENSE.txt and Microsoft-Rocketbox-LICENSE.md.'});
  console.log(file);
+}
+
+}
+if (process.argv[1] && pathToFileURL(resolve(process.argv[1])).href === import.meta.url) {
+ if (!process.argv[2]) throw Error('Pass the licensed source GLB path.');
+ await retargetPack(process.argv[2]);
 }

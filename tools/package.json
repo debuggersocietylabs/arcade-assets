@@ -8,7 +8,9 @@
     "textures": "node textures.mjs",
     "sketchfab": "node sketchfab.mjs",
     "catalog": "node catalog.mjs",
-    "validate": "node validate.mjs"
+    "validate": "node validate.mjs",
+    "test": "node --test *.test.mjs",
+    "check": "npm run catalog && npm run validate && npm test"
   },
   "dependencies": {
     "@gltf-transform/core": "^4.5.1",

@@ -1,0 +1,111 @@
+[
+ {
+  "task": [
+   "model",
+   "decorative_book_set_01",
+   "mission-and-work-props"
+  ],
+  "error": "'gltf'"
+ },
+ {
+  "task": [
+   "model",
+   "fir_tree_01",
+   "nature-and-terrain"
+  ],
+  "error": "source bundle exceeds 100 MB; curate a smaller replacement"
+ },
+ {
+  "task": [
+   "model",
+   "pine_tree_01",
+   "nature-and-terrain"
+  ],
+  "error": "source bundle exceeds 100 MB; curate a smaller replacement"
+ },
+ {
+  "task": [
+   "model",
+   "pine_sapling_medium",
+   "nature-and-terrain"
+  ],
+  "error": "source bundle exceeds 100 MB; curate a smaller replacement"
+ },
+ {
+  "task": [
+   "model",
+   "wall_clock"
+  ],
+  "error": "Labels/markings could not be confidently cleared of real-world branding; excluded from the fictional-world library."
+ },
+ {
+  "task": [
+   "model",
+   "small_plastic_torch"
+  ],
+  "error": "Labels/markings could not be confidently cleared of real-world branding; excluded from the fictional-world library."
+ },
+ {
+  "task": [
+   "model",
+   "screwdriver"
+  ],
+  "error": "Labels/markings could not be confidently cleared of real-world branding; excluded from the fictional-world library."
+ },
+ {
+  "task": [
+   "model",
+   "plastic_crate_01"
+  ],
+  "error": "Labels/markings could not be confidently cleared of real-world branding; excluded from the fictional-world library."
+ },
+ {
+  "task": [
+   "model",
+   "plastic_crate_02"
+  ],
+  "error": "Labels/markings could not be confidently cleared of real-world branding; excluded from the fictional-world library."
+ },
+ {
+  "task": [
+   "model",
+   "plastic_crate_03"
+  ],
+  "error": "Labels/markings could not be confidently cleared of real-world branding; excluded from the fictional-world library."
+ },
+ {
+  "task": [
+   "model",
+   "propane_tank"
+  ],
+  "error": "Labels/markings could not be confidently cleared of real-world branding; excluded from the fictional-world library."
+ },
+ {
+  "task": [
+   "model",
+   "small_lpg_tank"
+  ],
+  "error": "Labels/markings could not be confidently cleared of real-world branding; excluded from the fictional-world library."
+ },
+ {
+  "task": [
+   "model",
+   "power_box_01"
+  ],
+  "error": "Labels/markings could not be confidently cleared of real-world branding; excluded from the fictional-world library."
+ },
+ {
+  "task": [
+   "model",
+   "electric_stove"
+  ],
+  "error": "Labels/markings could not be confidently cleared of real-world branding; excluded from the fictional-world library."
+ },
+ {
+  "task": [
+   "model",
+   "metal_tool_chest"
+  ],
+  "error": "Labels/markings could not be confidently cleared of real-world branding; excluded from the fictional-world library."
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "library": "ual1",
+  "id": "u1-movement",
+  "label": "movement and traversal clips",
+  "clips": {
+   "Crouch_Fwd_Loop": "crouch_fwd",
+   "Crouch_Idle_Loop": "crouch_idle",
+   "Jump_Land": "jump_land",
+   "Jump_Loop": "jump",
+   "Jump_Start": "jump_start",
+   "Roll": "roll",
+   "Swim_Fwd_Loop": "swim_fwd",
+   "Swim_Idle_Loop": "swim_idle",
+   "Walk_Formal_Loop": "walk_formal",
+   "Walk_Loop": "walk"
+  },
+  "source": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "notes": "Optional CC0 Quaternius motions retargeted to the MIT adult Rocketbox skeleton. Horizontal hip drift removed; authored vertical motion retained. 30 fps with redundant keys reduced. Integrators must blend poses and coordinate gameplay movement, climbing and swimming. No new game features are enabled by adding these files."
+ },
+ {
+  "library": "ual1",
+  "id": "u1-social",
+  "label": "social and seated clips",
+  "clips": {
+   "Dance_Loop": "dance",
+   "Idle_Loop": "idle",
+   "Idle_Talking_Loop": "idle_talking",
+   "Idle_Torch_Loop": "idle_torch",
+   "Sitting_Enter": "sitting_enter",
+   "Sitting_Exit": "sitting_exit",
+   "Sitting_Idle_Loop": "sitting_idle",
+   "Sitting_Talking_Loop": "sitting_talking"
+  },
+  "source": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "notes": "Optional CC0 Quaternius motions retargeted to the MIT adult Rocketbox skeleton. Horizontal hip drift removed; authored vertical motion retained. 30 fps with redundant keys reduced. Integrators must blend poses and coordinate gameplay movement, climbing and swimming. No new game features are enabled by adding these files."
+ },
+ {
+  "library": "ual1",
+  "id": "u1-interactions",
+  "label": "interaction and reaction clips",
+  "clips": {
+   "Fixing_Kneeling": "fixing_kneeling",
+   "Hit_Chest": "hit_chest",
+   "Hit_Head": "hit_head",
+   "Interact": "interact",
+   "PickUp_Table": "pickup_table",
+   "Pistol_Aim_Down": "pistol_aim_down",
+   "Pistol_Aim_Up": "pistol_aim_up",
+   "Pistol_Idle_Loop": "pistol_idle",
+   "Punch_Cross": "punch_cross",
+   "Punch_Jab": "punch_jab",
+   "Push_Loop": "push",
+   "Sword_Attack": "sword_attack",
+   "Sword_Idle": "sword_idle"
+  },
+  "source": "https://quaternius.com/packs/universalanimationlibrary.html",
+  "notes": "Optional CC0 Quaternius motions retargeted to the MIT adult Rocketbox skeleton. Horizontal hip drift removed; authored vertical motion retained. 30 fps with redundant keys reduced. Integrators must blend poses and coordinate gameplay movement, climbing and swimming. No new game features are enabled by adding these files."
+ },
+ {
+  "library": "ual2",
+  "id": "u2-traversal",
+  "label": "climbing carrying and traversal clips",
+  "clips": {
+   "ClimbUp_1m": "climbup_1m",
+   "LayToIdle": "laytoidle",
+   "NinjaJump_Idle_Loop": "ninjajump_idle",
+   "NinjaJump_Land": "ninjajump_land",
+   "NinjaJump_Start": "ninjajump_start",
+   "Slide_Exit": "slide_exit",
+   "Slide_Loop": "slide",
+   "Slide_Start": "slide_start",
+   "Walk_Carry_Loop": "walk_carry"
+  },
+  "source": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "notes": "Optional CC0 Quaternius motions retargeted to the MIT adult Rocketbox skeleton. Horizontal hip drift removed; authored vertical motion retained. 30 fps with redundant keys reduced. Integrators must blend poses and coordinate gameplay movement, climbing and swimming. No new game features are enabled by adding these files."
+ },
+ {
+  "library": "ual2",
+  "id": "u2-civilian",
+  "label": "civilian activity clips",
+  "clips": {
+   "Chest_Open": "chest_open",
+   "Consume": "consume",
+   "Farm_Harvest": "farm_harvest",
+   "Farm_PlantSeed": "farm_plantseed",
+   "Farm_Watering": "farm_watering",
+   "Idle_FoldArms_Loop": "idle_foldarms",
+   "Idle_Lantern_Loop": "idle_lantern",
+   "Idle_No_Loop": "idle_no",
+   "Idle_Rail_Call": "idle_rail_call",
+   "Idle_Rail_Loop": "idle_rail",
+   "Idle_TalkingPhone_Loop": "idle_talkingphone",
+   "OverhandThrow": "overhandthrow",
+   "TreeChopping_Loop": "treechopping",
+   "Yes": "yes"
+  },
+  "source": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "notes": "Optional CC0 Quaternius motions retargeted to the MIT adult Rocketbox skeleton. Horizontal hip drift removed; authored vertical motion retained. 30 fps with redundant keys reduced. Integrators must blend poses and coordinate gameplay movement, climbing and swimming. No new game features are enabled by adding these files."
+ },
+ {
+  "library": "ual2",
+  "id": "u2-melee",
+  "label": "melee and reaction clips",
+  "clips": {
+   "Hit_Knockback": "hit_knockback",
+   "Melee_Hook": "melee_hook",
+   "Melee_Hook_Rec": "melee_hook_rec",
+   "Sword_Block": "sword_block",
+   "Sword_Dash": "sword_dash",
+   "Sword_Heavy_Combo": "sword_heavy_combo",
+   "Sword_Regular_A": "sword_regular_a",
+   "Sword_Regular_A_Rec": "sword_regular_a_rec",
+   "Sword_Regular_B": "sword_regular_b",
+   "Sword_Regular_B_Rec": "sword_regular_b_rec",
+   "Sword_Regular_C": "sword_regular_c",
+   "Sword_Regular_Combo": "sword_regular_combo"
+  },
+  "source": "https://quaternius.com/packs/universalanimationlibrary2.html",
+  "notes": "Optional CC0 Quaternius motions retargeted to the MIT adult Rocketbox skeleton. Horizontal hip drift removed; authored vertical motion retained. 30 fps with redundant keys reduced. Integrators must blend poses and coordinate gameplay movement, climbing and swimming. No new game features are enabled by adding these files."
+ }
+]
