@@ -30,6 +30,28 @@
    ]
   },
   {
+   "id": "animation/female-actions",
+   "category": "animation",
+   "name": "female retargeted action animations",
+   "file": "animations/female-actions.glb",
+   "gender": "female",
+   "license": "MIT",
+   "author": "Quaternius; Microsoft",
+   "source": "https://quaternius.com/packs/universalanimationlibrary.html",
+   "notes": "CC0 UAL1 Standard clips retargeted to MIT Rocketbox skeleton. 30fps, in-place locomotion, authored death/aim/fire/reload/drive. See licenses/Quaternius-UAL-LICENSE.txt and Microsoft-Rocketbox-LICENSE.md.",
+   "bytes": 1993596,
+   "triangles": 0,
+   "animations": [
+    "fall",
+    "jog",
+    "sprint_action",
+    "pistol_aim",
+    "pistol_fire",
+    "pistol_reload",
+    "drive"
+   ]
+  },
+  {
    "id": "animation/male",
    "category": "animation",
    "name": "male animation set",
@@ -57,6 +79,28 @@
     "phone",
     "dance",
     "sit"
+   ]
+  },
+  {
+   "id": "animation/male-actions",
+   "category": "animation",
+   "name": "male retargeted action animations",
+   "file": "animations/male-actions.glb",
+   "gender": "male",
+   "license": "MIT",
+   "author": "Quaternius; Microsoft",
+   "source": "https://quaternius.com/packs/universalanimationlibrary.html",
+   "notes": "CC0 UAL1 Standard clips retargeted to MIT Rocketbox skeleton. 30fps, in-place locomotion, authored death/aim/fire/reload/drive. See licenses/Quaternius-UAL-LICENSE.txt and Microsoft-Rocketbox-LICENSE.md.",
+   "bytes": 2414776,
+   "triangles": 0,
+   "animations": [
+    "fall",
+    "jog",
+    "sprint_action",
+    "pistol_aim",
+    "pistol_fire",
+    "pistol_reload",
+    "drive"
    ]
   },
   {

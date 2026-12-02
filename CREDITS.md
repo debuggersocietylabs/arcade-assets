@@ -276,3 +276,7 @@ Every asset in this repository, grouped by licence and author. CC-BY assets **mu
 - Police Female 01 (`character/police-female-01.lod`): https://github.com/microsoft/Microsoft-Rocketbox
 - Police Male 01 (`character/police-male-01`): https://github.com/microsoft/Microsoft-Rocketbox
 - Police Male 01 (`character/police-male-01.lod`): https://github.com/microsoft/Microsoft-Rocketbox
+
+## Quaternius; Microsoft (MIT)
+- female retargeted action animations (`animation/female-actions`): https://quaternius.com/packs/universalanimationlibrary.html
+- male retargeted action animations (`animation/male-actions`): https://quaternius.com/packs/universalanimationlibrary.html
