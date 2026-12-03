@@ -1,0 +1,32 @@
+[
+  {
+    "file": "textures/combat-fx/smoke.png",
+    "url": "https://raw.githubusercontent.com/Calinou/kenney-particle-pack/master/addons/kenney_particle_pack/smoke_05.png",
+    "sha256": "4c6607566fba4cb3e949f56ed0c38d49fddba844b29e8ec94d5fda20be1a8b01"
+  },
+  {
+    "file": "textures/combat-fx/dust.png",
+    "url": "https://raw.githubusercontent.com/Calinou/kenney-particle-pack/master/addons/kenney_particle_pack/smoke_04.png",
+    "sha256": "be2579db131de274567e0e1b5a2e81f9790205f0e68a3c1a038d130a7b24e092"
+  },
+  {
+    "file": "textures/combat-fx/spark.png",
+    "url": "https://raw.githubusercontent.com/Calinou/kenney-particle-pack/master/addons/kenney_particle_pack/spark_04.png",
+    "sha256": "e3fac37e94127b3b5fcfaaf91eca8c157dc32d08a760e8c9df35dc5fcf017407"
+  },
+  {
+    "file": "textures/combat-fx/scorch.png",
+    "url": "https://raw.githubusercontent.com/Calinou/kenney-particle-pack/master/addons/kenney_particle_pack/scorch_02.png",
+    "sha256": "7408707eb3cd1aacb86bd008a99696b71df21df233227002bb9ba6ddc6b4da02"
+  },
+  {
+    "file": "textures/combat-fx/flame.png",
+    "url": "https://raw.githubusercontent.com/Calinou/kenney-particle-pack/master/addons/kenney_particle_pack/fire_01.png",
+    "sha256": "258f4fcbf20b20afe137fc4688ef24d6467a3e71b412c3dc9b400cd2c0ed3ce3"
+  },
+  {
+    "file": "textures/combat-fx/muzzle.png",
+    "url": "https://raw.githubusercontent.com/Calinou/kenney-particle-pack/master/addons/kenney_particle_pack/muzzle_03.png",
+    "sha256": "878f9e23a11427caf10946571950eb7ce55d672ab3a1c6c792436c4613ad6cbe"
+  }
+]

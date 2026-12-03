@@ -68,3 +68,7 @@ Poly Haven API requests identify this project with a dedicated User-Agent. Acqui
 ## Remaining high-value gaps
 
 Dedicated realistic motorcycle/handlebar poses; paired adult hostage animations; modern helicopters, rail vehicles and modern cargo ships with clear redistribution rights; detailed enterable storefront shells; destructible/ragdoll setups. Existing cars, boats and aircraft remain available. Do not fill these gaps with incompatible, branded, ripped, or redistribution-restricted files.
+
+## Combat feedback masks — 2026-12-03
+
+Six 256px CC0 Kenney Particle Pack masks in `textures/combat-fx/`: smoke, dust, spark, scorch, flame and muzzle. Use small pooled billboards and surface-oriented scorch cards; tint dust by surface and use brief sparks only for metal. Source licence is preserved at `licenses/kenney-particle-pack.txt`; the receipt and repeatable importer are under `tools/combat-effects*`. Keep bright effects brief and particle counts bounded.

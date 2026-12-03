@@ -423,6 +423,14 @@ Every asset in this repository, grouped by licence and author. CC-BY assets **mu
 - KayKit medium simulation motions (`animation/kaykit-medium-simulation`): https://kaylousberg.itch.io/kaykit-character-animations
 - KayKit medium tools motions (`animation/kaykit-medium-tools`): https://kaylousberg.itch.io/kaykit-character-animations
 
+## Kenney Vleugels (Kenney.nl) (CC0-1.0)
+- Kenney dust particle mask (`texture/combat-fx-dust`): https://kenney.nl/assets/particle-pack
+- Kenney flame particle mask (`texture/combat-fx-flame`): https://kenney.nl/assets/particle-pack
+- Kenney muzzle particle mask (`texture/combat-fx-muzzle`): https://kenney.nl/assets/particle-pack
+- Kenney scorch particle mask (`texture/combat-fx-scorch`): https://kenney.nl/assets/particle-pack
+- Kenney smoke particle mask (`texture/combat-fx-smoke`): https://kenney.nl/assets/particle-pack
+- Kenney spark particle mask (`texture/combat-fx-spark`): https://kenney.nl/assets/particle-pack
+
 ## Kirill Sannikov (Poly Haven) (CC0-1.0)
 - Arm Chair 01 (`props/armchair-01`): https://polyhaven.com/a/ArmChair_01
 - Arm Chair 01 (low detail) (`props/armchair-01.lod`): https://polyhaven.com/a/ArmChair_01

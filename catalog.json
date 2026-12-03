@@ -14844,6 +14844,102 @@
    "bytes": 581113
   },
   {
+   "id": "texture/combat-fx-dust",
+   "category": "texture",
+   "name": "Kenney dust particle mask",
+   "file": "textures/combat-fx/dust.png",
+   "license": "CC0-1.0",
+   "author": "Kenney Vleugels (Kenney.nl)",
+   "source": "https://kenney.nl/assets/particle-pack",
+   "tags": [
+    "combat",
+    "impact",
+    "particle",
+    "CC0"
+   ],
+   "bytes": 46091
+  },
+  {
+   "id": "texture/combat-fx-flame",
+   "category": "texture",
+   "name": "Kenney flame particle mask",
+   "file": "textures/combat-fx/flame.png",
+   "license": "CC0-1.0",
+   "author": "Kenney Vleugels (Kenney.nl)",
+   "source": "https://kenney.nl/assets/particle-pack",
+   "tags": [
+    "combat",
+    "impact",
+    "particle",
+    "CC0"
+   ],
+   "bytes": 44211
+  },
+  {
+   "id": "texture/combat-fx-muzzle",
+   "category": "texture",
+   "name": "Kenney muzzle particle mask",
+   "file": "textures/combat-fx/muzzle.png",
+   "license": "CC0-1.0",
+   "author": "Kenney Vleugels (Kenney.nl)",
+   "source": "https://kenney.nl/assets/particle-pack",
+   "tags": [
+    "combat",
+    "impact",
+    "particle",
+    "CC0"
+   ],
+   "bytes": 29155
+  },
+  {
+   "id": "texture/combat-fx-scorch",
+   "category": "texture",
+   "name": "Kenney scorch particle mask",
+   "file": "textures/combat-fx/scorch.png",
+   "license": "CC0-1.0",
+   "author": "Kenney Vleugels (Kenney.nl)",
+   "source": "https://kenney.nl/assets/particle-pack",
+   "tags": [
+    "combat",
+    "impact",
+    "particle",
+    "CC0"
+   ],
+   "bytes": 33086
+  },
+  {
+   "id": "texture/combat-fx-smoke",
+   "category": "texture",
+   "name": "Kenney smoke particle mask",
+   "file": "textures/combat-fx/smoke.png",
+   "license": "CC0-1.0",
+   "author": "Kenney Vleugels (Kenney.nl)",
+   "source": "https://kenney.nl/assets/particle-pack",
+   "tags": [
+    "combat",
+    "impact",
+    "particle",
+    "CC0"
+   ],
+   "bytes": 37993
+  },
+  {
+   "id": "texture/combat-fx-spark",
+   "category": "texture",
+   "name": "Kenney spark particle mask",
+   "file": "textures/combat-fx/spark.png",
+   "license": "CC0-1.0",
+   "author": "Kenney Vleugels (Kenney.nl)",
+   "source": "https://kenney.nl/assets/particle-pack",
+   "tags": [
+    "combat",
+    "impact",
+    "particle",
+    "CC0"
+   ],
+   "bytes": 29232
+  },
+  {
    "id": "texture/concrete",
    "category": "texture",
    "name": "concrete",
